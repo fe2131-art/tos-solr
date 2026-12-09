@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the Apache Solr TOS 7 Docker application.
+# File name MUST be: solr.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# __PUBLISHER__ is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "Apache Solr"
+auth = "__PUBLISHER__"
+descript = "Apache Solr 是 TerraMaster NAS 上的搜索平台，在单个独立容器中提供管理界面和 HTTP API，用于索引和查询文档（不使用 SolrCloud 或外部 ZooKeeper）。基于官方 Apache Solr 容器镜像打包（Apache-2.0）；核心、索引和配置保存在 TOS 数据文件夹中，首次启动时会将随附的 _default 配置集复制到该文件夹，以便您可以从管理界面创建核心。默认没有登录且连接为明文 HTTP，任何能访问该端口的人都可以索引、查询和删除数据并管理核心。请仅在可信局域网中使用，切勿暴露到互联网。首次下载约 380 MB。"
+
+[zh-hk]
+name = "Apache Solr"
+auth = "__PUBLISHER__"
+descript = "Apache Solr 是 TerraMaster NAS 上的搜尋平台，在單個獨立容器中提供管理介面和 HTTP API，用於索引和查詢文件（不使用 SolrCloud 或外部 ZooKeeper）。基於官方 Apache Solr 容器映像打包（Apache-2.0）；核心、索引和設定保存在 TOS 資料資料夾中，首次啟動時會將隨附的 _default 設定集複製到該資料夾，以便您可以從管理介面建立核心。預設沒有登入且連線為明文 HTTP，任何能存取該連接埠的人都可以索引、查詢和刪除資料並管理核心。請僅在可信區域網路中使用，切勿暴露到網際網路。首次下載約 380 MB。"
+
+[en-us]
+name = "Apache Solr"
+auth = "__PUBLISHER__"
+descript = "Apache Solr is a search platform for your TerraMaster NAS, with an admin UI and HTTP APIs for indexing and querying documents in a single standalone container (no SolrCloud or external ZooKeeper). Packaged from the official Apache Solr container image (Apache-2.0); cores, indexes and configuration are stored in the TOS data folder, and the bundled _default configset is copied there on first start so you can create a core from the admin UI. There is no login by default and the connection is plain HTTP, so anyone who can reach the port can index, query and delete data and administer cores. Trusted LAN only, never expose it to the internet. The first download is about 380 MB."
+
+[ko-kr]
+name = "Apache Solr"
+auth = "__PUBLISHER__"
+descript = "Apache Solr는 TerraMaster NAS용 검색 플랫폼으로, 단일 독립 컨테이너에서 문서 색인과 쿼리를 위한 관리 UI와 HTTP API를 제공합니다(SolrCloud나 외부 ZooKeeper 없음). 공식 Apache Solr 컨테이너 이미지(Apache-2.0)로 패키징되었으며, 코어·인덱스·설정은 TOS 데이터 폴더에 저장되고, 번들된 _default configset이 첫 시작 시 그 폴더로 복사되어 관리 UI에서 코어를 만들 수 있습니다. 기본적으로 로그인이 없고 연결은 평문 HTTP이므로 포트에 접근할 수 있는 누구나 데이터를 색인·조회·삭제하고 코어를 관리할 수 있습니다. 신뢰할 수 있는 LAN에서만 사용하고 인터넷에 노출하지 마십시오. 첫 다운로드는 약 380 MB입니다."
+
+[ja-jp]
+name = "Apache Solr"
+auth = "__PUBLISHER__"
+descript = "Apache Solr は TerraMaster NAS 上で動作する検索プラットフォームで、単一のスタンドアロンコンテナでドキュメントの索引付けと検索のための管理 UI と HTTP API を提供します（SolrCloud や外部 ZooKeeper は使用しません）。公式 Apache Solr コンテナイメージ（Apache-2.0）でパッケージングされ、コア・インデックス・設定は TOS データフォルダに保存されます。同梱の _default configset は初回起動時にそのフォルダへコピーされるため、管理 UI からコアを作成できます。デフォルトではログインはなく接続は平文 HTTP のため、ポートに到達できる人は誰でもデータの索引付け・検索・削除やコアの管理ができます。信頼できる LAN 内でのみ使用し、インターネットに公開しないでください。初回ダウンロードは約 380 MB です。"
+
+[de-de]
+name = "Apache Solr"
+auth = "__PUBLISHER__"
+descript = "Apache Solr ist eine Suchplattform für Ihr TerraMaster NAS, mit Admin-UI und HTTP-APIs zum Indizieren und Abfragen von Dokumenten in einem einzigen eigenständigen Container (kein SolrCloud oder externes ZooKeeper). Gepackt aus dem offiziellen Apache-Solr-Container-Image (Apache-2.0); Cores, Indizes und Konfiguration werden im TOS-Datenordner gespeichert, und das mitgelieferte _default-Configset wird beim ersten Start dorthin kopiert, damit Sie einen Core über die Admin-UI erstellen können. Standardmäßig gibt es keine Anmeldung und die Verbindung ist unverschlüsseltes HTTP, sodass jeder, der den Port erreichen kann, Daten indizieren, abfragen und löschen sowie Cores verwalten kann. Nur im vertrauenswürdigen LAN verwenden, niemals dem Internet aussetzen. Der erste Download beträgt etwa 380 MB."
+
+[fr-fr]
+name = "Apache Solr"
+auth = "__PUBLISHER__"
+descript = "Apache Solr est une plateforme de recherche pour votre NAS TerraMaster, avec une interface d'administration et des API HTTP pour indexer et interroger des documents dans un seul conteneur autonome (sans SolrCloud ni ZooKeeper externe). Packagé à partir de l'image de conteneur officielle Apache Solr (Apache-2.0) ; les cores, index et la configuration sont stockés dans le dossier de données TOS, et le configset _default fourni y est copié au premier démarrage afin que vous puissiez créer un core depuis l'interface d'administration. Il n'y a aucune connexion par défaut et la liaison est en HTTP en clair, donc quiconque peut atteindre le port peut indexer, interroger et supprimer des données et administrer les cores. Réseau local de confiance uniquement, ne l'exposez jamais à Internet. Le premier téléchargement est d'environ 380 Mo."
+
+[it-it]
+name = "Apache Solr"
+auth = "__PUBLISHER__"
+descript = "Apache Solr è una piattaforma di ricerca per il tuo NAS TerraMaster, con interfaccia di amministrazione e API HTTP per indicizzare e interrogare documenti in un singolo container autonomo (senza SolrCloud o ZooKeeper esterno). Pacchettizzato dall'immagine container ufficiale di Apache Solr (Apache-2.0); core, indici e configurazione sono salvati nella cartella dati TOS, e il configset _default incluso vi viene copiato al primo avvio così da poter creare un core dall'interfaccia di amministrazione. Per impostazione predefinita non c'è accesso e la connessione è HTTP in chiaro, quindi chiunque possa raggiungere la porta può indicizzare, interrogare ed eliminare dati e amministrare i core. Solo LAN fidata, non esporlo mai a Internet. Il primo download è di circa 380 MB."
+
+[es-es]
+name = "Apache Solr"
+auth = "__PUBLISHER__"
+descript = "Apache Solr es una plataforma de búsqueda para tu NAS TerraMaster, con interfaz de administración y API HTTP para indexar y consultar documentos en un solo contenedor independiente (sin SolrCloud ni ZooKeeper externo). Empaquetado desde la imagen de contenedor oficial de Apache Solr (Apache-2.0); los cores, índices y la configuración se guardan en la carpeta de datos de TOS, y el configset _default incluido se copia allí en el primer inicio para que puedas crear un core desde la interfaz de administración. Por defecto no hay inicio de sesión y la conexión es HTTP sin cifrar, por lo que cualquiera que pueda llegar al puerto puede indexar, consultar y borrar datos y administrar cores. Solo en una LAN de confianza, nunca lo expongas a Internet. La primera descarga es de unos 380 MB."
+
+[hu-hu]
+name = "Apache Solr"
+auth = "__PUBLISHER__"
+descript = "Az Apache Solr keresőplatform a TerraMaster NAS-on, admin felülettel és HTTP API-kkal dokumentumok indexeléséhez és lekérdezéséhez egyetlen önálló konténerben (SolrCloud vagy külső ZooKeeper nélkül). A hivatalos Apache Solr konténerképből csomagolva (Apache-2.0); a core-ok, indexek és a konfiguráció a TOS adatmappában tárolódnak, és a mellékelt _default configset az első indításkor oda másolódik, így az admin felületről hozhat létre core-t. Alapértelmezés szerint nincs bejelentkezés, és a kapcsolat titkosítatlan HTTP, így bárki, aki eléri a portot, indexelhet, lekérdezhet és törölhet adatokat, valamint kezelheti a core-okat. Csak megbízható LAN-on használja, soha ne tegye ki az internetnek. Az első letöltés körülbelül 380 MB."
+
+[pl-pl]
+name = "Apache Solr"
+auth = "__PUBLISHER__"
+descript = "Apache Solr to platforma wyszukiwania dla Twojego NAS TerraMaster, z interfejsem administracyjnym i API HTTP do indeksowania i odpytywania dokumentów w jednym samodzielnym kontenerze (bez SolrCloud i zewnętrznego ZooKeepera). Spakowane z oficjalnego obrazu kontenera Apache Solr (Apache-2.0); core'y, indeksy i konfiguracja są przechowywane w folderze danych TOS, a dołączony configset _default jest tam kopiowany przy pierwszym uruchomieniu, aby można było utworzyć core z interfejsu administracyjnego. Domyślnie nie ma logowania, a połączenie to zwykły HTTP, więc każdy, kto może dotrzeć do portu, może indeksować, odpytywać i usuwać dane oraz zarządzać core'ami. Tylko zaufana sieć LAN, nigdy nie wystawiaj na Internet. Pierwsze pobranie to około 380 MB."
+
+[tr-tr]
+name = "Apache Solr"
+auth = "__PUBLISHER__"
+descript = "Apache Solr, TerraMaster NAS'ınız için bir arama platformudur; tek bir bağımsız kapsayıcıda belgeleri dizine eklemek ve sorgulamak için yönetim arayüzü ve HTTP API'leri sunar (SolrCloud veya harici ZooKeeper yok). Resmi Apache Solr kapsayıcı görüntüsünden paketlenmiştir (Apache-2.0); core'lar, dizinler ve yapılandırma TOS veri klasöründe saklanır ve paketteki _default configset ilk başlatmada oraya kopyalanır, böylece yönetim arayüzünden core oluşturabilirsiniz. Varsayılan olarak oturum açma yoktur ve bağlantı düz HTTP'dir, bu nedenle bağlantı noktasına ulaşabilen herkes veri dizine ekleyebilir, sorgulayabilir ve silebilir, core'ları yönetebilir. Yalnızca güvenilir LAN'da kullanın, asla internete açmayın. İlk indirme yaklaşık 380 MB'dir."
+
+[ru-ru]
+name = "Apache Solr"
+auth = "__PUBLISHER__"
+descript = "Apache Solr — это поисковая платформа для вашего TerraMaster NAS, с интерфейсом администратора и HTTP API для индексации и поиска документов в одном автономном контейнере (без SolrCloud и внешнего ZooKeeper). Упаковано из официального образа контейнера Apache Solr (Apache-2.0); ядра (cores), индексы и конфигурация хранятся в папке данных TOS, а прилагаемый configset _default копируется туда при первом запуске, чтобы вы могли создать ядро из интерфейса администратора. По умолчанию входа нет, а соединение — обычный HTTP, поэтому любой, кто может достичь порта, может индексировать, запрашивать и удалять данные и управлять ядрами. Только доверенная локальная сеть, никогда не открывайте доступ из интернета. Первая загрузка — около 380 МБ."
+
+[pt-pt]
+name = "Apache Solr"
+auth = "__PUBLISHER__"
+descript = "O Apache Solr é uma plataforma de pesquisa para o seu NAS TerraMaster, com interface de administração e APIs HTTP para indexar e consultar documentos num único contentor autónomo (sem SolrCloud nem ZooKeeper externo). Empacotado a partir da imagem de contentor oficial do Apache Solr (Apache-2.0); os cores, índices e a configuração são guardados na pasta de dados do TOS, e o configset _default incluído é copiado para lá no primeiro arranque para que possa criar um core a partir da interface de administração. Por predefinição não há início de sessão e a ligação é HTTP simples, pelo que qualquer pessoa que consiga alcançar a porta pode indexar, consultar e eliminar dados e administrar cores. Apenas LAN de confiança, nunca o exponha à Internet. O primeiro download é de cerca de 380 MB."
+
+[cs-cz]
+name = "Apache Solr"
+auth = "__PUBLISHER__"
+descript = "Apache Solr je vyhledávací platforma pro váš NAS TerraMaster, s administrátorským rozhraním a HTTP API pro indexování a dotazování dokumentů v jednom samostatném kontejneru (bez SolrCloud a externího ZooKeeperu). Zabaleno z oficiálního kontejnerového obrazu Apache Solr (Apache-2.0); core, indexy a konfigurace jsou uloženy ve složce dat TOS a přibalený configset _default se tam při prvním spuštění zkopíruje, abyste mohli vytvořit core z administrátorského rozhraní. Ve výchozím nastavení není žádné přihlášení a připojení je prosté HTTP, takže kdokoli, kdo dosáhne na port, může indexovat, dotazovat a mazat data a spravovat core. Pouze důvěryhodná LAN, nikdy nevystavujte internetu. První stažení má asi 380 MB."
+
+[da-dk]
+name = "Apache Solr"
+auth = "__PUBLISHER__"
+descript = "Apache Solr er en søgeplatform til din TerraMaster NAS, med admin-UI og HTTP API'er til at indeksere og forespørge dokumenter i én selvstændig container (ingen SolrCloud eller ekstern ZooKeeper). Pakket fra det officielle Apache Solr-containerimage (Apache-2.0); cores, indekser og konfiguration gemmes i TOS-data-mappen, og det medfølgende _default-configset kopieres dertil ved første start, så du kan oprette en core fra admin-UI'et. Der er som standard ingen login, og forbindelsen er almindelig HTTP, så enhver, der kan nå porten, kan indeksere, forespørge og slette data og administrere cores. Kun pålideligt LAN, udsæt den aldrig for internettet. Den første download er ca. 380 MB."
+
+[nl-nl]
+name = "Apache Solr"
+auth = "__PUBLISHER__"
+descript = "Apache Solr is een zoekplatform voor uw TerraMaster NAS, met beheerinterface en HTTP-API's voor het indexeren en bevragen van documenten in één zelfstandige container (geen SolrCloud of externe ZooKeeper). Verpakt vanuit de officiële Apache Solr-containerimage (Apache-2.0); cores, indexen en configuratie worden opgeslagen in de TOS-gegevensmap, en de meegeleverde _default-configset wordt daar bij de eerste start naartoe gekopieerd zodat u een core kunt maken vanuit de beheerinterface. Standaard is er geen aanmelding en is de verbinding gewone HTTP, dus iedereen die de poort kan bereiken, kan gegevens indexeren, bevragen en verwijderen en cores beheren. Alleen vertrouwd LAN, stel het nooit bloot aan internet. De eerste download is ongeveer 380 MB."
+
+[nb-no]
+name = "Apache Solr"
+auth = "__PUBLISHER__"
+descript = "Apache Solr er en søkeplattform for TerraMaster NAS-en din, med admin-grensesnitt og HTTP-API-er for å indeksere og spørre dokumenter i én frittstående container (ingen SolrCloud eller ekstern ZooKeeper). Pakket fra det offisielle Apache Solr-containerbildet (Apache-2.0); cores, indekser og konfigurasjon lagres i TOS-datamappen, og det medfølgende _default-configsetet kopieres dit ved første oppstart slik at du kan opprette en core fra admin-grensesnittet. Det er som standard ingen innlogging, og tilkoblingen er vanlig HTTP, så alle som kan nå porten, kan indeksere, spørre og slette data og administrere cores. Bare pålitelig LAN, aldri eksponer den for internett. Første nedlasting er ca. 380 MB."
+
+[sv-se]
+name = "Apache Solr"
+auth = "__PUBLISHER__"
+descript = "Apache Solr är en sökplattform för din TerraMaster NAS, med admin-gränssnitt och HTTP-API:er för att indexera och fråga dokument i en enda fristående container (ingen SolrCloud eller extern ZooKeeper). Paketerad från den officiella Apache Solr-containerbilden (Apache-2.0); cores, index och konfiguration lagras i TOS-datamappen, och det medföljande _default-configsetet kopieras dit vid första start så att du kan skapa en core från admin-gränssnittet. Som standard finns ingen inloggning och anslutningen är vanlig HTTP, så alla som kan nå porten kan indexera, fråga och radera data och administrera cores. Endast betrott LAN, exponera den aldrig mot internet. Den första nedladdningen är cirka 380 MB."
+
+[el-gr]
+name = "Apache Solr"
+auth = "__PUBLISHER__"
+descript = "Το Apache Solr είναι μια πλατφόρμα αναζήτησης για το TerraMaster NAS σας, με διεπαφή διαχείρισης και HTTP API για ευρετηρίαση και ερωτήματα εγγράφων σε ένα μόνο αυτόνομο κοντέινερ (χωρίς SolrCloud ή εξωτερικό ZooKeeper). Συσκευασμένο από την επίσημη εικόνα κοντέινερ Apache Solr (Apache-2.0)· τα cores, τα ευρετήρια και η διαμόρφωση αποθηκεύονται στον φάκελο δεδομένων TOS, και το συνοδευτικό configset _default αντιγράφεται εκεί κατά την πρώτη εκκίνηση ώστε να μπορείτε να δημιουργήσετε core από τη διεπαφή διαχείρισης. Από προεπιλογή δεν υπάρχει σύνδεση και η σύνδεση είναι απλό HTTP, οπότε όποιος μπορεί να φτάσει στη θύρα μπορεί να ευρετηριάζει, να ερωτά και να διαγράφει δεδομένα και να διαχειρίζεται cores. Μόνο αξιόπιστο LAN, μην το εκθέτετε ποτέ στο διαδίκτυο. Η πρώτη λήψη είναι περίπου 380 MB."
+
+[ro-ro]
+name = "Apache Solr"
+auth = "__PUBLISHER__"
+descript = "Apache Solr este o platformă de căutare pentru NAS-ul dvs. TerraMaster, cu interfață de administrare și API-uri HTTP pentru indexarea și interogarea documentelor într-un singur container independent (fără SolrCloud sau ZooKeeper extern). Ambalat din imaginea oficială de container Apache Solr (Apache-2.0); core-urile, indexurile și configurația sunt stocate în folderul de date TOS, iar configset-ul _default inclus este copiat acolo la prima pornire pentru a putea crea un core din interfața de administrare. Implicit nu există autentificare, iar conexiunea este HTTP simplu, astfel încât oricine poate ajunge la port poate indexa, interoga și șterge date și administra core-uri. Doar LAN de încredere, nu îl expuneți niciodată la internet. Prima descărcare este de aproximativ 380 MB."
+
+[th-th]
+name = "Apache Solr"
+auth = "__PUBLISHER__"
+descript = "Apache Solr คือแพลตฟอร์มการค้นหาสำหรับ TerraMaster NAS ของคุณ พร้อมอินเทอร์เฟซผู้ดูแลระบบและ HTTP API สำหรับการทำดัชนีและค้นหาเอกสารในคอนเทนเนอร์แบบสแตนด์อโลนเดียว (ไม่มี SolrCloud หรือ ZooKeeper ภายนอก) แพ็กเกจจากอิมเมจคอนเทนเนอร์ Apache Solr อย่างเป็นทางการ (Apache-2.0) คอร์ ดัชนี และการตั้งค่าจะถูกเก็บไว้ในโฟลเดอร์ข้อมูล TOS และ configset _default ที่รวมมาจะถูกคัดลอกไปที่นั่นเมื่อเริ่มครั้งแรก เพื่อให้คุณสร้างคอร์จากอินเทอร์เฟซผู้ดูแลระบบได้ โดยค่าเริ่มต้นไม่มีการเข้าสู่ระบบและการเชื่อมต่อเป็น HTTP ธรรมดา ดังนั้นใครก็ตามที่เข้าถึงพอร์ตได้สามารถทำดัชนี ค้นหา และลบข้อมูล รวมถึงจัดการคอร์ได้ ใช้เฉพาะ LAN ที่เชื่อถือได้เท่านั้น อย่าเปิดเผยสู่อินเทอร์เน็ต การดาวน์โหลดครั้งแรกประมาณ 380 MB"
+
+[vi-vn]
+name = "Apache Solr"
+auth = "__PUBLISHER__"
+descript = "Apache Solr là nền tảng tìm kiếm cho NAS TerraMaster của bạn, với giao diện quản trị và các API HTTP để lập chỉ mục và truy vấn tài liệu trong một vùng chứa độc lập duy nhất (không có SolrCloud hay ZooKeeper bên ngoài). Được đóng gói từ hình ảnh vùng chứa Apache Solr chính thức (Apache-2.0); các core, chỉ mục và cấu hình được lưu trong thư mục dữ liệu TOS, và configset _default đi kèm được sao chép vào đó khi khởi động lần đầu để bạn có thể tạo core từ giao diện quản trị. Theo mặc định không có đăng nhập và kết nối là HTTP thuần, vì vậy bất kỳ ai có thể truy cập cổng đều có thể lập chỉ mục, truy vấn và xóa dữ liệu và quản trị các core. Chỉ dùng trong LAN tin cậy, không bao giờ phơi bày ra internet. Lần tải xuống đầu tiên khoảng 380 MB."
+
+[id-id]
+name = "Apache Solr"
+auth = "__PUBLISHER__"
+descript = "Apache Solr adalah platform pencarian untuk NAS TerraMaster Anda, dengan UI admin dan API HTTP untuk mengindeks dan mengkueri dokumen dalam satu kontainer mandiri (tanpa SolrCloud atau ZooKeeper eksternal). Dikemas dari image kontainer resmi Apache Solr (Apache-2.0); core, indeks, dan konfigurasi disimpan di folder data TOS, dan configset _default bawaan disalin ke sana saat pertama kali dimulai agar Anda dapat membuat core dari UI admin. Secara bawaan tidak ada login dan koneksinya HTTP biasa, sehingga siapa pun yang dapat menjangkau port dapat mengindeks, mengkueri, dan menghapus data serta mengelola core. Hanya LAN tepercaya, jangan pernah mengeksposnya ke internet. Unduhan pertama sekitar 380 MB."
+
+[ar-sa]
+name = "Apache Solr"
+auth = "__PUBLISHER__"
+descript = "Apache Solr هي منصة بحث لجهاز TerraMaster NAS الخاص بك، مع واجهة إدارة وواجهات HTTP API لفهرسة المستندات والاستعلام عنها في حاوية مستقلة واحدة (بدون SolrCloud أو ZooKeeper خارجي). مُعبأة من صورة حاوية Apache Solr الرسمية (Apache-2.0)؛ تُحفظ الـ cores والفهارس والإعدادات في مجلد بيانات TOS، ويُنسخ configset _default المرفق إلى هناك عند أول تشغيل حتى تتمكن من إنشاء core من واجهة الإدارة. لا يوجد تسجيل دخول افتراضيًا والاتصال HTTP عادي، لذا يمكن لأي شخص يصل إلى المنفذ فهرسة البيانات والاستعلام عنها وحذفها وإدارة الـ cores. شبكة محلية موثوقة فقط، لا تعرضه للإنترنت أبدًا. التنزيل الأول حوالي 380 MB."
+
+[he-il]
+name = "Apache Solr"
+auth = "__PUBLISHER__"
+descript = "Apache Solr היא פלטפורמת חיפוש עבור TerraMaster NAS שלך, עם ממשק ניהול ו-HTTP API לאינדוקס ושאילתת מסמכים בקונטיינר עצמאי אחד (ללא SolrCloud או ZooKeeper חיצוני). ארוז מתמונת הקונטיינר הרשמית של Apache Solr (Apache-2.0); ה-cores, האינדקסים והתצורה נשמרים בתיקיית הנתונים של TOS, וה-configset _default המצורף מועתק לשם בהפעלה הראשונה כדי שתוכל ליצור core מממשק הניהול. כברירת מחדל אין התחברות והחיבור הוא HTTP רגיל, כך שכל מי שיכול להגיע ליציאה יכול לאנדקס, לשאול ולמחוק נתונים ולנהל cores. רשת מקומית מהימנה בלבד, לעולם אל תחשוף אותו לאינטרנט. ההורדה הראשונה היא כ-380 MB."

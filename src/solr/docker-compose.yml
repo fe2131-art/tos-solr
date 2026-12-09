@@ -1,0 +1,86 @@
+version: "3.8"
+
+services:
+  __APP_ID__:
+    # Official Apache Solr image (library/solr on
+    # Docker Hub, the Apache Solr project's own
+    # image), version-pinned to the 10.1.0 release
+    # tag, not latest.
+    image: solr:10.1.0
+    container_name: __APP_ID__
+    restart: unless-stopped
+    # The image default user is the solr user
+    # (uid/gid 8983) and its entrypoint does not chown
+    # /var/solr, so a TOS data folder owned by the NAS
+    # admin user would be unwritable for 8983 and the
+    # container would fail on first boot. Running as
+    # 1000:1000 keeps files in the TOS data folder
+    # owned by the NAS admin user (same choice as
+    # Grafana, Komga and Vikunja). No Solr script
+    # requires the solr uid (verified by reading the
+    # entrypoint, init-var-solr and bin/solr).
+    user: "1000:1000"
+    volumes:
+      # /var/solr is the image's data volume
+      # (SOLR_HOME=/var/solr/data, logs in
+      # /var/solr/logs, log4j2.xml alongside). Cores,
+      # indexes and configuration live here, so
+      # mounting the TOS data folder keeps them across
+      # restarts and upgrades. An empty data folder is
+      # safe: the entrypoint's init-var-solr creates
+      # data/ and logs/ and copies log4j2.xml on first
+      # start (verified live).
+      - /Volume1/DockerAppData/__APP_ID__/data:/var/solr
+    # Admin UI / HTTP API port only (8983 inside the
+    # container): the admin UI, core administration,
+    # indexing and query APIs are all served from
+    # this one port. This runs Solr in standalone
+    # mode (the image default; SOLR_MODE is not set),
+    # so there is no SolrCloud and no ZooKeeper port
+    # to publish — disclosed in the .lang.
+    ports:
+      - "18157:8983"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+    # The bind mount above hides the configsets that
+    # ship inside the image at /var/solr/data/
+    # configsets, and init-var-solr does not restore
+    # them, so creating a core with the _default
+    # configset from the admin UI would fail on an
+    # empty data folder (verified live: CREATE with
+    # configSet=_default returned 400 before this
+    # copy). Copy the bundled configsets from
+    # /opt/solr/server/solr/configsets into the data
+    # folder without overwriting existing files
+    # (cp -n), so user edits survive restarts, then
+    # exec the image's own solr-foreground command.
+    command: ["bash", "-c", "mkdir -p /var/solr/data/configsets && cp -rn /opt/solr/server/solr/configsets/. /var/solr/data/configsets/ && exec solr-foreground"]
+    # No credential is packaged and no login is
+    # configured: Solr ships with authentication and
+    # authorization disabled unless security plugins
+    # are configured (the server logs that warning at
+    # startup, verified live), so anyone who can
+    # reach the port can index, query and delete data
+    # and administer cores over plain HTTP — trusted
+    # LAN only, never expose it to the internet (see
+    # the .lang, disclosed in all 26 languages).
+    healthcheck:
+      # The image ships NO healthcheck of its own, so
+      # the compose adds one: /solr/admin/info/system
+      # answers 200 once the server is up (there is no
+      # login). The image ships curl (verified live).
+      # Proxy variables are unset first so the probe
+      # always goes directly to loopback even if the
+      # host environment defines a proxy. Verified
+      # live: exit 0 against the running server,
+      # exit 1 against a wrong port.
+      test: ["CMD-SHELL", "unset http_proxy https_proxy HTTP_PROXY HTTPS_PROXY; curl -fs --max-time 5 http://127.0.0.1:8983/solr/admin/info/system >/dev/null || exit 1"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+
+x-app-meta:
+  web:
+    port: 18157
+    protocol: http
